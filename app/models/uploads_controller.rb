@@ -14,7 +14,6 @@ class UploadsController < ApplicationController
     csv_file = params[:file]
 
     begin
-      binding.break
       CSV.foreach(csv_file.path, headers: true) do |row|
         # Example: print each row to logs
         Rails.logger.info(row.to_h)
