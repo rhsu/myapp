@@ -13,4 +13,5 @@ Rails.application.routes.draw do
   # root "posts#index"
 
   resources :examples, only: [:index]
+  resources :uploads, only: [:create]
 end
