@@ -1,2 +1,2 @@
-class Posts < ApplicationRecord
+class Post < ApplicationRecord
 end

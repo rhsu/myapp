@@ -14,4 +14,5 @@ Rails.application.routes.draw do
 
   resources :examples, only: [:index]
   resources :uploads, only: [:create]
+  resources :documents, only: [:index, :create, :show]
 end
