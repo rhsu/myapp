@@ -33,7 +33,6 @@ class DocumentsController < ApplicationController
     begin
       CSV.foreach(csv_file.path, headers: true).with_index do |row, index|
         # Rails.logger.info(row.to_h)
-        binding.break
         d.file_content["content"] << row.to_h.transform_keys {|k| k.strip }. transform_values { |v| v.strip }
       end
 
