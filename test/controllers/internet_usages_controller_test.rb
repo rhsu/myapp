@@ -2,12 +2,6 @@ require "test_helper"
 
 class InternetUsagesControllerTest < ActionDispatch::IntegrationTest
 
-    # setup do
-    #     5.times do 
-    #         create(:user)
-    #     end
-    # end
-
     test "GET #index returns all internet_usages" do
         create(:internet_usage, year: 2000, region: "North Africa") 
         get "/internet_usages", as: :json

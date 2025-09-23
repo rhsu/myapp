@@ -15,6 +15,6 @@ Rails.application.routes.draw do
   resources :examples, only: [:index]
   resources :uploads, only: [:create]
   resources :documents, only: [:index, :create, :show]
-  resources :users, only: [:index]
+  resources :users, only: [:index, :update]
   resources :internet_usages, only: [:index, :create, :update]
 end

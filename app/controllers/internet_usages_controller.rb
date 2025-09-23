@@ -3,7 +3,6 @@ class InternetUsagesController < ApplicationController
   skip_before_action :verify_authenticity_token
 
   def index
-    binding.break
     internet_usages = InternetUsage.all
 
     # filter by year
