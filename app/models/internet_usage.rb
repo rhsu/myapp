@@ -1,0 +1,2 @@
+class InternetUsage < ApplicationRecord 
+end
